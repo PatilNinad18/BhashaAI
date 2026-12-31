@@ -1,0 +1,38 @@
+checkpoint_root: checkpoints
+baseline_sha256:
+  comparison.json: 78684b7df26000d2707110a31ed8bb7d6543ed922b38c90d5d27743e01134292
+  qwen/manifest.json: 22c6006f111eceefbf0684e3b95b0647cdefa077f1c9c8772a693922bbdfbb54
+  qwen/metrics.json: 8a4a42170f04b3caa3bd4ce08154611f69428f019f337d3893fcffc4aeb4ef04
+  qwen/predictions.jsonl: 900177a87269a86e957d8a0e07a111cda0f37271eb338d943b693f48757bc3f4
+  qwen/sessions.jsonl: fda6fc9ca10923b0afc701087da991cc50a6ccdd7a814b41d8138da6d9d03aa4
+  indictrans2/manifest.json: ec60cd3e163508b5db8e9979b435af74a384e64235572c1f7dbe35296cf89429
+  indictrans2/metrics.json: 23bdf435edd57b0a44983496fae674a1403e29bbf7da37b46243dd4cd188c451
+  indictrans2/predictions.jsonl: abf1b43da5bd82b52c2d265b89e1baa9cdc85c97afc1de7fee211c5358d89074
+  indictrans2/sessions.jsonl: f3eff02ec5885a5776f21f032f01d0a465e265ff8e771b2309dfa219f6f662e3
+training:
+  precision: nf4
+  double_quantization: true
+  compute_dtype: bf16
+  rank: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  bias: none
+  max_length: 512
+  batch_size: 1
+  gradient_accumulation: 8
+  epochs: 2
+  optimizer: torch-adamw
+  learning_rate: 0.0002
+  weight_decay: 0.01
+  scheduler: cosine
+  warmup_ratio: 0.03
+  max_gradient_norm: 1.0
+  gradient_checkpointing: true
+  use_cache: false
+  seed: 42
+  validation_every_steps: 100
+  checkpoint_every_steps: 40
+  preview_max_new_tokens: 128
+  preflight_train_per_mode: 8
+  preflight_validation_per_mode: 2

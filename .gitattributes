@@ -1,0 +1,14 @@
+# Frozen inference checksums cover the exact bytes on disk.
+src/bhashaai/*.py text eol=lf
+configs/*.json text eol=lf
+configs/*.yaml text eol=lf
+src/bhashaai/api/swagger/*.js -text
+src/bhashaai/api/swagger/*.css -text
+
+# Preserve the final blank lines in the recorded inference sources and configs.
+configs/generation.yaml whitespace=-blank-at-eof
+configs/model.yaml whitespace=-blank-at-eof
+src/bhashaai/config.py whitespace=-blank-at-eof
+src/bhashaai/inference.py whitespace=-blank-at-eof
+src/bhashaai/metrics.py whitespace=-blank-at-eof
+src/bhashaai/prompts.py whitespace=-blank-at-eof

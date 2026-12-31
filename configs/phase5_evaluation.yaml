@@ -1,0 +1,13 @@
+training_directory: checkpoints/phase4-qlora-v1
+output_directory: data/evaluation/phase5-finetuned-v1
+selected_step: 300
+completed_steps: 626
+checkpoint_count: 19
+training_sha256:
+  manifest.json: 7abdc80a272abd6cc6e9ff96d6e13983f0897acccba127ed957d481b5953de81
+  events.jsonl: 9070177d4e2540395953f5c55c95906ec323c57da8ad1305e35e156bcff956b5
+  reload_verification.json: 6e1120957ce95c8ffb035d521f3656020651847c4b416ab79c999488e7efa8b6
+  final-adapter/manifest.json: d85f26aea1adb98f71e933dac699169ada75e634cbc129e2ddc4270de9ab6371
+  checkpoints/step-000300/metadata.json: c3bd0fe37b9a41b2ea2ceba25d2f1b8896be35eaf15869c9bff29b0b0be0827c
+  checkpoints/step-000626/metadata.json: e4fab32e4adc0cd9d8ac5beed11acf2dbd52d3c466da2e474e6d8f3c66c73a59
+  final-adapter/adapter_model.safetensors: cb71ce9e87484f974a667ea9c400ef417fec1a1703ef4189ca85443a798236cf

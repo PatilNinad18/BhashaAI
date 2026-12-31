@@ -1,0 +1,50 @@
+output_directory: data/evaluation/phase5-hybrid-v1
+phase5a_sha256:
+  comparison_charts.png: c7803a42e9109fcfd456e3573ca24e85f7cb2a4011702f12f5ab7c0ac0161fc8
+  comparison.json: a8ee54b50ddad51b105f07f7a46fa085e0c56ced5c3bdc22472abe79d3108de1
+  manifest.json: 16ca4c84ff54a0dc2ee2689519362f40bcb6ef2215a5a5e626cc42b1ace2d615
+  metrics.json: f0a87465f149c0615df91c849246513df3e1eda2deef82d33891867dfd9d3bb8
+  predictions.jsonl: dddfafdde7e0f730f6c65d8fbd42b0238c658d066124a48d00e3af393fc771ec
+  qualitative.json: b7e0e963bbf9dfece9fb028a6f48f0f34c1978f47ddd0b85ebcce309fecec79b
+  sessions.jsonl: 43ebf33854b34952a3eb91f3b2b469af82d806a6fed4f9f79fe48a503b84cabf
+seed: 15122026
+pilot_per_mode: 12
+reviewed_control_cases:
+  simplify:
+    - eval-val_core-004-simplify
+    - eval-val_core-006-simplify
+    - eval-val_core-003-simplify
+    - eval-val_core-029-simplify
+    - eval-val_core-034-simplify
+  explain:
+    - eval-val_core-025-explain
+    - eval-val_core-029-explain
+    - eval-val_core-007-explain
+    - eval-val_core-022-explain
+    - eval-val_core-008-explain
+historical_preview_case: eval-val_core-025-simplify
+pilot_ids:
+  - eval-val_core-004-simplify
+  - eval-val_core-006-simplify
+  - eval-val_core-003-simplify
+  - eval-val_core-029-simplify
+  - eval-val_core-034-simplify
+  - eval-val_core-025-simplify
+  - eval-val_core-040-simplify
+  - eval-val_core-031-simplify
+  - eval-val_core-014-simplify
+  - eval-val_core-010-simplify
+  - eval-val_core-013-simplify
+  - eval-val_core-027-simplify
+  - eval-val_core-025-explain
+  - eval-val_core-029-explain
+  - eval-val_core-007-explain
+  - eval-val_core-022-explain
+  - eval-val_core-008-explain
+  - eval-val_core-012-explain
+  - eval-val_core-019-explain
+  - eval-val_core-010-explain
+  - eval-val_core-005-explain
+  - eval-val_core-013-explain
+  - eval-val_core-015-explain
+  - eval-val_core-002-explain

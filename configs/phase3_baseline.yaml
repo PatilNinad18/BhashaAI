@@ -1,0 +1,43 @@
+dataset:
+  directory: data/processed/research-v1
+  manifest_sha256: 7087b6a56f1682573d781aef1a3acd08591a5e1634041d3b5f28ed8dcc513c29
+  train_sha256: 138ca2160cf413677dd9c54c2e79e61d83dccc662853bf68f568d2920ac84e91
+  validation_sha256: 16c066379f899be613d248c69e1b6e99287127f68a9594faef98b19a24d756a8
+output_directory: data/evaluation/phase3-baseline-v1
+generation_config: configs/phase3_generation.yaml
+models:
+  qwen:
+    configuration: configs/model.yaml
+    generation_tokens:
+      bos_token_id: 151643
+      eos_token_id: [151645, 151643]
+      pad_token_id: 151643
+    files:
+      config.json: 1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197
+      generation_config.json: 2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2
+      model.safetensors.index.json: 0d660e94b165eb912669a5249dff44b83188c4777a07ddb9611fb78d91b0578d
+      model-00001-of-00002.safetensors: 169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5
+      model-00002-of-00002.safetensors: 912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9
+      tokenizer_config.json: d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101
+      tokenizer.json: aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4
+      vocab.json: ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910
+      merges.txt: 8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5
+  indictrans2:
+    configuration: configs/indictrans2.yaml
+    generation_tokens:
+      decoder_start_token_id: 2
+      eos_token_id: 2
+      pad_token_id: 1
+    files:
+      config.json: 1429519f3b36f8bab631ed632b328a3422c19c4225c825dcde27c545746f475e
+      generation_config.json: 6c8b29ae72e680d5a2d9e849567f6f556d3f4e9bbd42434964a646f49b556972
+      model.safetensors: 0039e4304e9889acc5c8350a193311d07aa5399b6d9fb0445e8fde19e3533bb5
+      configuration_indictrans.py: d7e4ce84efacc18981228f5071b00dba6e3bf165f8ea7bcc8ecdada8942e1a52
+      modeling_indictrans.py: 99a90c287f959ad4ad30c2dcfbd0bb0675e8658d6d40c1db3a218615a08f706f
+      tokenization_indictrans.py: 35396cf65b9fdc21379f8bc12cd658eec32fbe5de87a25fa5f4df190c5ffc4e3
+      tokenizer_config.json: 283f76ffdd7e553ec7f108ad8eeb0124052db4bdadd924b3c291c591c8dd6625
+      special_tokens_map.json: 9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793
+      dict.SRC.json: c6f65113581422c8777991d3770123c63447fe63dc5f3e8f4187eeff7553a689
+      dict.TGT.json: f7817850c9e4b99c59fad57d0611c7720f1921f215e6f247cf25d52eff7f1146
+      model.SRC: 3cedc5cbcc740369b76201942a0f096fec7287fee039b55bdb956f301235b914
+      model.TGT: ac9257c8e76b8b607705b959cc3d075656ea33032f7a974e467b8941df6e98d4
